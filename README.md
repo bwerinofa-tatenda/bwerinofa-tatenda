@@ -1,6 +1,6 @@
 # Hi, I'm Tatenda 👋
 
-### 💻 Software Engineer | 🤖 AI & Machine Learning | 📊 Data & Analytics
+### Software Engineer | AI & Machine Learning | Data & Analytics
 
 I'm a software engineer interested in building practical, data-driven solutions to complex problems. My work spans software development, data engineering, AI, and financial technology.
 
