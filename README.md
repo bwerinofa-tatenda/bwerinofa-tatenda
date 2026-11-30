@@ -1,5 +1,3 @@
- <img src="profile.png">
-
 # Hi, I'm Tatenda 👋
 
 ### 💻 Software Engineer | 🤖 AI & Machine Learning | 📊 Data & Analytics
