@@ -1,18 +1,28 @@
-<img src = "profile.png">
+ <img src="profile.png">
 
-# Hi there I'm Tatenda 👋
+# Hi, I'm Tatenda 👋
 
-### 📈 💻 🔣 💸 I enjoy investing, data analysis, finance and quantitative research
-### 🤖 💱 🖥️ 💰 I'm into data science, machine learning, programming, math and economics
+### 💻 Software Engineer | 🤖 AI & Machine Learning | 📊 Data & Analytics
 
-## Programming Languages
-- Python
-- R
-- VBA (Visual Basic for Applications)
-- SQL
+I'm a software engineer interested in building practical, data-driven solutions to complex problems. My work spans software development, data engineering, AI, and financial technology.
 
-#### NB: THIS IS NOT INVESTMENT ADVICE!! the files in this profile are indicative of an application of my learning and research over years that may be useful to someone else on the same path.
-#### Open to modifications and corrections, please leave a ⭐ if you found something helpful. 
-_note that these are resources that were once offline that I am uploading after cleaning the code and organising the files, something may be out of place or incomplete. I am constantly improving and updating this profile to ensure that all files are present and all descriptions are given. Thank you!_
+I'm particularly interested in applied AI, machine learning, quantitative research, financial systems, and the intersection of technology and economics.
 
-Last Updated: 25/06/2022
+## Areas of Interest
+
+- **Software Engineering** — Backend and frontend development, system design, APIs, and building scalable applications.
+- **Artificial Intelligence** — Applied AI, LLMs, intelligent agents, model integration, and machine learning.
+- **Data & Analytics** — Data engineering, analytics, statistical modelling, and data-intensive systems.
+- **Finance & Economics** — Financial markets, quantitative research, investment analysis, and financial technology.
+
+## A Note About My Repositories
+
+Some repositories contain resources, tools, and implementations developed through my learning, professional experience, and independent research. Others are cleaned-up and organised versions of projects and materials that were previously stored offline.
+
+I welcome feedback, corrections, suggestions, and contributions. If you find something useful, feel free to leave a ⭐ or contribute to making it better.
+
+**Disclaimer:** Any financial, investment, or quantitative research material shared here is for educational and informational purposes only. Nothing in these repositories should be interpreted as financial or investment advice.
+
+I'm continuously learning, experimenting, and improving these projects. Some repositories may be incomplete or still evolving, and I'll update them as I go.
+
+---
